@@ -6,11 +6,11 @@ How do numerical methods, geometry and cooling conditions influence heat dissipa
 
 | Ordner | Thema | Name |
 |---|---|---|
-| `person1_grundlagen` | Grundlagen und Validierung | |
-| `person2_fem` | FEM-Solver und Netzkonvergenz | |
-| `person3_zeitintegration` | Zeitintegration | |
-| `person4_geometrien` | Kühlkörper-Geometrien | |
-| `person5_cpu_gpu` | CPU-/GPU-Kühlung | |
+| `person1_grundlagen` | Grundlagen und Validierung | Matthias |
+| `person2_fem` | FEM-Solver und Netzkonvergenz | Rafael |
+| `person3_zeitintegration` | Zeitintegration | Manu |
+| `person4_geometrien` | Kühlkörper-Geometrien | Andreas |
+| `person5_cpu_gpu` | CPU-/GPU-Kühlung | Elias |
 | `praesentation` | Folien und fertige Grafiken | alle |
 
 **Jeder arbeitet nur in seinem eigenen Ordner.** So gibt es keine Konflikte, und am Schluss ist automatisch alles beisammen.
