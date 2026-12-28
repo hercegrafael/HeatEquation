@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Betriebssystem / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Große Simulationsdateien (lassen sich neu berechnen)
+*.vtu
+*.pvtu
+*.pvd
+*.h5
