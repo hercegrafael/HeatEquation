@@ -1,4 +1,4 @@
-# Person 3: Zeitintegration
+# Manu: Zeitintegration
 
 - θ-Methode: explizites Euler, Crank-Nicolson, implizites Euler
 - Stabilität, Genauigkeit und Rechenzeit
